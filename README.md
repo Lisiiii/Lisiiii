@@ -1,8 +1,6 @@
 ### 你好呀，陌生人。 👋
 我是Lrinaus!
 
-我目前正在上海交通大学攻读硕士研究生，主要兴趣在图形学与计算机视觉相关领域。
-
 :page_with_curl: 我的主要技术栈:
 <p align="left">
   <a href="https://skillicons.dev">
@@ -36,8 +34,6 @@
 ### Hi there 👋
 
 I'm Lrinaus!
-
-I am currently pursuing a master's degree at Shanghai Jiao Tong University, with a particular interest in computer graphics and computer vision.
 
 :page_with_curl: My main technical stack:
 <p align="left">
