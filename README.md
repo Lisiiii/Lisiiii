@@ -30,8 +30,9 @@
 - ...
 
 ---
-🎲 欢迎访问我的[个人博客](Lisii.cn)!虽然已经很久没有更新，但也许你会找到一些有用的信息！ 
-<img src="https://github.com/user-attachments/assets/c614d91e-5074-425d-8837-5d14e3288c1d"  height="400" />
+🎲 欢迎访问我的[个人博客](Lisii.cn)!也许你会找到一些有用的信息！ 
+[博客项目](https://github.com/Lisiiii/kanade-blog)
+<img width="3060" height="1953" alt="image" src="https://github.com/user-attachments/assets/95a885ce-8296-4eb4-b195-efa22cb47a8a" />
 
 ---
 
@@ -68,6 +69,6 @@ I'm Lrinaus!
 - ...
 
 ---
-🎲 Welcome to my [website](Lisii.cn)!Maybe you can some useful and interesting contents, but it hasnt been updated for a long time. 
+🎲 Welcome to my [website](Lisii.cn)!Maybe you can some useful and interesting contents. 
 
-<img src="https://github.com/user-attachments/assets/c614d91e-5074-425d-8837-5d14e3288c1d"  height="400" />
+<img width="3060" height="1953" alt="image" src="https://github.com/user-attachments/assets/95a885ce-8296-4eb4-b195-efa22cb47a8a" />
